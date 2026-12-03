@@ -242,9 +242,11 @@
 .medalsCard {
   position: absolute;
   bottom: -24px;
-  left: 50%;
-  transform: translateX(-50%);
+  /* Centraliza sem usar transform: o framer-motion sobrescreve o transform ao animar o "y" */
+  left: 0;
+  right: 0;
   display: flex;
+  justify-content: center;
   gap: 16px;
   white-space: nowrap;
   z-index: 2;
@@ -334,6 +336,7 @@
     position: relative;
     bottom: unset;
     left: unset;
+    right: unset;
     transform: none;
     width: auto;
     max-width: 100%;

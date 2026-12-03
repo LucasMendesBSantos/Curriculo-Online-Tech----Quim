@@ -14,6 +14,8 @@ function parseName(filename) {
 const MEDAL_LINKS = {
   'Selo Digital Safety -- Solo.png':
     'https://www.credly.com/badges/23828b1e-643b-446a-a1cb-a49c10dab842',
+  'Selo Learn-A-Thon -- Participant.png':
+    'https://www.credly.com/badges/21663944-ff29-4e0e-81e3-11dc7a8656ea',
 };
 
 export const medals = Object.entries(modules)
